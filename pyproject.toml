@@ -1,0 +1,14 @@
+[tool.poetry]
+name = "myAuxiliary"
+version = "0.4.0"
+description = "A lightweight Python utility module providing helper functions for string manipulation, file handling, date operations, and XML processing."
+authors = ["oliverrudow <oliver.rudow@googlemail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.14"
+setuptools = "==82.0.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
