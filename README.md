@@ -69,35 +69,3 @@ is_valid = aux.check_file_exists("data/report.txt")
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-
-
-# An example tuple from a definition file
-config_entry = ("Database", "port", 5432, int)
-
-# Safe access using Enum indices
-section = config_entry[MyTuple.SECTION_NAME]
-option = config_entry[MyTuple.OPTION_NAME]
-value = config_entry[MyTuple.DATA_CONTENT]
-data_type = config_entry[MyTuple.TYPE_OF_DATA]
-
-print(f"Section: {section}, Option: {option}, Value: {value} (Type: {data_type})")
-# Output: Section: Database, Option: port, Value: 5432 (Type: <class 'int'>)
-```
-
-### Type Validation Example
-You can easily validate that the data content matches your declared type rule:
-
-```python
-if len(config_entry) == TUPLE_LEN:
-    expected_type = config_entry[MyTuple.TYPE_OF_DATA]
-    actual_value = config_entry[MyTuple.DATA_CONTENT]
-    
-    # Check if the value matches the expected type metadata
-    if isinstance(actual_value, expected_type):
-        print("Configuration entry is valid!")
-    else:
-        print("Type mismatch detected!")
-```
-
-## License
-This project is licensed under the [MIT License](LICENSE).
