@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="629de730-e916-4455-80e6-e38f1ba79d79" name="Changes" comment="change to poetry" />
+    <list default="true" id="629de730-e916-4455-80e6-e38f1ba79d79" name="Changes" comment="change to poetry">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/lib/myauxiliary/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/lib/myauxiliary/myAuxiliary.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myauxiliary/myAuxiliary.py" beforeDir="false" afterPath="$PROJECT_DIR$/myauxiliary/myAuxiliary.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -33,6 +38,69 @@
     &quot;accountId&quot;: &quot;d29dd37c-87ea-4001-9a0c-add186cd1bd7&quot;
   }
 }</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000022181437" />
+      <entry key="S2" value="1.0068627380337267" />
+      <entry key="S5" value="1.1363467778644267" />
+      <entry key="S10" value="1.37460587776606" />
+      <entry key="S30" value="2.184479744290324" />
+      <entry key="S60" value="3.8250177095532716" />
+      <entry key="M2" value="7.003328239575477" />
+      <entry key="M5" value="12.090597539111052" />
+      <entry key="M10" value="15.023876526439716" />
+      <entry key="M15" value="16.215603895138393" />
+      <entry key="M30" value="17.53584872374227" />
+      <entry key="H1" value="18.248900955057454" />
+      <entry key="H2" value="18.619558383119518" />
+      <entry key="H4" value="18.808538689176828" />
+      <entry key="D1" value="18.967915984644037" />
+      <entry key="W1" value="18.995412293215562" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9526379980439373" />
+      <entry key="MS500" value="0.990342874090513" />
+      <entry key="S2" value="1.0043922589034486" />
+      <entry key="S5" value="1.1349937708134412" />
+      <entry key="S10" value="1.3726517071732156" />
+      <entry key="S30" value="2.164771429404224" />
+      <entry key="S60" value="3.790589379340308" />
+      <entry key="M2" value="6.963266736660866" />
+      <entry key="M5" value="12.060347681191132" />
+      <entry key="M10" value="15.004705335757532" />
+      <entry key="M15" value="16.20173233004198" />
+      <entry key="M30" value="17.528310209463704" />
+      <entry key="H1" value="18.24496922674577" />
+      <entry key="H2" value="18.617550329473563" />
+      <entry key="H4" value="18.80752391204003" />
+      <entry key="D1" value="18.967745344487245" />
+      <entry key="W1" value="18.995387878824417" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
@@ -41,27 +109,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.myAuxiliary.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.myAuxiliary.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/Users/oliverrudow/PycharmProjects/myAuxiliary/build/lib",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/build/lib" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/myauxiliary" />
       <recent name="$PROJECT_DIR$/myaxiliary" />
@@ -77,7 +154,7 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/auxiliary_me" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/myauxiliary" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
@@ -102,8 +179,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PY-261.24374.152" />
-        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PY-262.10968.92" />
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
       </set>
     </attachedChunks>
   </component>
@@ -128,6 +205,14 @@
       <workItem from="1782067426447" duration="1034000" />
       <workItem from="1782069692899" duration="13000" />
       <workItem from="1782070111021" duration="670000" />
+      <workItem from="1782538599308" duration="96000" />
+      <workItem from="1782659752959" duration="48000" />
+      <workItem from="1783272969553" duration="50000" />
+      <workItem from="1783837552688" duration="10000" />
+      <workItem from="1784363745708" duration="8000" />
+      <workItem from="1786198812764" duration="17000" />
+      <workItem from="1786371708099" duration="17000" />
+      <workItem from="1792312067897" duration="436000" />
     </task>
     <task id="LOCAL-00001" summary="initial commit">
       <option name="closed" value="true" />
@@ -153,7 +238,15 @@
       <option name="project" value="LOCAL" />
       <updated>1782070144434</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="change to poetry">
+      <option name="closed" value="true" />
+      <created>1782538688585</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1782538688585</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

@@ -12,6 +12,7 @@ __copyright__: str = "Copyright 2026, Brain Center Höfen"
 from datetime import datetime
 from os import path
 import time
+import numpy
 from typing import Pattern
 from re import search, VERBOSE, compile, sub
 from pathlib import Path
@@ -199,10 +200,17 @@ def get_last_modification_from_file(str_file_name_in: str) -> str:
     # ISO-Format
     return f'{struct_time .tm_year}-{struct_time .tm_mon}-{struct_time .tm_mday}'
 
+def calc_business_days(str_start_date: str | datetime, str_end_date: str | datetime) -> int:
+
+    # end-date is exclusive
+    return int(numpy.busday_count(str_start_date, str_end_date)) + 1
+
 
 if __name__ == "__main__":
     str_file_name = 'Oliver_' + datetime.now().strftime('%Y%m%d') + '.txt'
     print(str_file_name)
     print(check_date_in_object_name(str_file_name))
+
+    print(calc_business_days('2026-10-17', '2026-10-21'))
 
 
