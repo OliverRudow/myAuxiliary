@@ -203,7 +203,7 @@ def get_last_modification_from_file(str_file_name_in: str) -> str:
 def calc_business_days(str_start_date: str | datetime.date, str_end_date: str | datetime.date) -> int:
 
     # end-date is exclusive
-    return int(numpy.busday_count(str_start_date, str_end_date)) + 1
+    return int(numpy.busday_count(str_start_date, str_end_date))
 
 
 if __name__ == "__main__":

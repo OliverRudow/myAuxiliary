@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="629de730-e916-4455-80e6-e38f1ba79d79" name="Changes" comment="change to poetry">
+    <list default="true" id="629de730-e916-4455-80e6-e38f1ba79d79" name="Changes" comment="caalc_business_days added">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/lib/myauxiliary/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/lib/myauxiliary/myAuxiliary.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/myauxiliary/myAuxiliary.py" beforeDir="false" afterPath="$PROJECT_DIR$/myauxiliary/myAuxiliary.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -45,60 +43,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000022181437" />
-      <entry key="S2" value="1.0068627380337267" />
-      <entry key="S5" value="1.1363467778644267" />
-      <entry key="S10" value="1.37460587776606" />
-      <entry key="S30" value="2.184479744290324" />
-      <entry key="S60" value="3.8250177095532716" />
-      <entry key="M2" value="7.003328239575477" />
-      <entry key="M5" value="12.090597539111052" />
-      <entry key="M10" value="15.023876526439716" />
-      <entry key="M15" value="16.215603895138393" />
-      <entry key="M30" value="17.53584872374227" />
-      <entry key="H1" value="18.248900955057454" />
-      <entry key="H2" value="18.619558383119518" />
-      <entry key="H4" value="18.808538689176828" />
-      <entry key="D1" value="18.967915984644037" />
-      <entry key="W1" value="18.995412293215562" />
+      <entry key="MS500" value="1.0000949811006536" />
+      <entry key="S2" value="1.0987209439813987" />
+      <entry key="S5" value="1.3960624957643832" />
+      <entry key="S10" value="1.6293402839586961" />
+      <entry key="S30" value="1.8745549349296333" />
+      <entry key="S60" value="2.1169187610669824" />
+      <entry key="M2" value="3.6707605768905864" />
+      <entry key="M5" value="13.036028320468322" />
+      <entry key="M10" value="25.169396638567296" />
+      <entry key="M15" value="32.20739571284906" />
+      <entry key="M30" value="41.79198990588633" />
+      <entry key="H1" value="47.85830284686118" />
+      <entry key="H2" value="51.28223537658072" />
+      <entry key="H4" value="53.10268931811021" />
+      <entry key="D1" value="54.67829310920833" />
+      <entry key="W1" value="54.953905442045794" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="S2" value="6.039966120330283E-119" />
+      <entry key="S5" value="6.22575142523796E-48" />
+      <entry key="S10" value="3.3162631025859675E-24" />
+      <entry key="S30" value="2.3305917273876854E-8" />
+      <entry key="S60" value="2.1546488451056487E-4" />
+      <entry key="M2" value="0.02074839852241608" />
+      <entry key="M5" value="0.32163203734154905" />
+      <entry key="M10" value="0.8020212810633369" />
+      <entry key="M15" value="1.0875902711039356" />
+      <entry key="M30" value="1.474846024400751" />
+      <entry key="H1" value="1.7174657913765694" />
+      <entry key="H2" value="1.853356582203477" />
+      <entry key="H4" value="1.925282551962084" />
+      <entry key="D1" value="1.9873486926009438" />
+      <entry key="W1" value="1.9981877511994601" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9526379980439373" />
-      <entry key="MS500" value="0.990342874090513" />
-      <entry key="S2" value="1.0043922589034486" />
-      <entry key="S5" value="1.1349937708134412" />
-      <entry key="S10" value="1.3726517071732156" />
-      <entry key="S30" value="2.164771429404224" />
-      <entry key="S60" value="3.790589379340308" />
-      <entry key="M2" value="6.963266736660866" />
-      <entry key="M5" value="12.060347681191132" />
-      <entry key="M10" value="15.004705335757532" />
-      <entry key="M15" value="16.20173233004198" />
-      <entry key="M30" value="17.528310209463704" />
-      <entry key="H1" value="18.24496922674577" />
-      <entry key="H2" value="18.617550329473563" />
-      <entry key="H4" value="18.80752391204003" />
-      <entry key="D1" value="18.967745344487245" />
-      <entry key="W1" value="18.995387878824417" />
+      <entry key="MS100" value="2.9150015775968264E-7" />
+      <entry key="MS500" value="0.049316881344306875" />
+      <entry key="S2" value="0.5239126066086274" />
+      <entry key="S5" value="1.0481889675078595" />
+      <entry key="S10" value="1.4153520661758332" />
+      <entry key="S30" value="1.790231443118999" />
+      <entry key="S60" value="2.072116367872895" />
+      <entry key="M2" value="3.665947560125417" />
+      <entry key="M5" value="13.337887779293707" />
+      <entry key="M10" value="25.95309285458093" />
+      <entry key="M15" value="33.27907407243942" />
+      <entry key="M30" value="43.25619511315179" />
+      <entry key="H1" value="49.56955959312858" />
+      <entry key="H2" value="53.13223112678955" />
+      <entry key="H4" value="55.02622258121852" />
+      <entry key="D1" value="56.66534025388566" />
+      <entry key="W1" value="56.952049864225366" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -109,32 +107,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.myAuxiliary.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "ai.playground.ignore.import.keys.banner.in.settings": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/Users/oliverrudow/PycharmProjects/myAuxiliary/build/lib",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.myAuxiliary.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/oliverrudow/PycharmProjects/myAuxiliary/build/lib&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/build/lib" />
@@ -212,7 +210,10 @@
       <workItem from="1784363745708" duration="8000" />
       <workItem from="1786198812764" duration="17000" />
       <workItem from="1786371708099" duration="17000" />
-      <workItem from="1792312067897" duration="436000" />
+      <workItem from="1792312067897" duration="1481000" />
+      <workItem from="1792337107635" duration="494000" />
+      <workItem from="1792765389498" duration="923000" />
+      <workItem from="1792851250502" duration="14000" />
     </task>
     <task id="LOCAL-00001" summary="initial commit">
       <option name="closed" value="true" />
@@ -246,7 +247,23 @@
       <option name="project" value="LOCAL" />
       <updated>1782538688585</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="caalc_business_days added">
+      <option name="closed" value="true" />
+      <created>1792312800159</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1792312800159</updated>
+    </task>
+    <task id="LOCAL-00006" summary="caalc_business_days added">
+      <option name="closed" value="true" />
+      <created>1792313529939</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1792313529939</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -255,9 +272,10 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="initial commit" />
     <MESSAGE value="change to poetry" />
-    <option name="LAST_COMMIT_MESSAGE" value="change to poetry" />
+    <MESSAGE value="caalc_business_days added" />
+    <option name="LAST_COMMIT_MESSAGE" value="caalc_business_days added" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/myAuxiliary$myAuxiliary.coverage" NAME="myAuxiliary Coverage Results" MODIFIED="1774514610657" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/auxiliary_me" />
+    <SUITE FILE_PATH="coverage/myAuxiliary$myAuxiliary.coverage" NAME="myAuxiliary Coverage Results" MODIFIED="1792312600528" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/myauxiliary" />
   </component>
 </project>
