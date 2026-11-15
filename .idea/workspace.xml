@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="629de730-e916-4455-80e6-e38f1ba79d79" name="Changes" comment="caalc_business_days added">
+    <list default="true" id="629de730-e916-4455-80e6-e38f1ba79d79" name="Changes" comment="calc_business_days added">
+      <change beforePath="$PROJECT_DIR$/.idea/myAuxiliary.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/myAuxiliary.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/myauxiliary/myAuxiliary.py" beforeDir="false" afterPath="$PROJECT_DIR$/myauxiliary/myAuxiliary.py" afterDir="false" />
     </list>
@@ -156,9 +157,9 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/myauxiliary/myAuxiliary.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -177,8 +178,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PY-262.10968.92" />
-        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.206" />
+        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
       </set>
     </attachedChunks>
   </component>
@@ -213,7 +214,8 @@
       <workItem from="1792312067897" duration="1481000" />
       <workItem from="1792337107635" duration="494000" />
       <workItem from="1792765389498" duration="923000" />
-      <workItem from="1792851250502" duration="14000" />
+      <workItem from="1792851250502" duration="73000" />
+      <workItem from="1794736999177" duration="438000" />
     </task>
     <task id="LOCAL-00001" summary="initial commit">
       <option name="closed" value="true" />
@@ -263,7 +265,15 @@
       <option name="project" value="LOCAL" />
       <updated>1792313529939</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="calc_business_days added">
+      <option name="closed" value="true" />
+      <created>1792851311808</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1792851311809</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -273,7 +283,8 @@
     <MESSAGE value="initial commit" />
     <MESSAGE value="change to poetry" />
     <MESSAGE value="caalc_business_days added" />
-    <option name="LAST_COMMIT_MESSAGE" value="caalc_business_days added" />
+    <MESSAGE value="calc_business_days added" />
+    <option name="LAST_COMMIT_MESSAGE" value="calc_business_days added" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/myAuxiliary$myAuxiliary.coverage" NAME="myAuxiliary Coverage Results" MODIFIED="1792312600528" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/myauxiliary" />
